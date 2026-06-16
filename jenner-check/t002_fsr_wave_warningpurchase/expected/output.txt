@@ -1,0 +1,30 @@
+                                                   The FREQ Procedure
+
+Table of wave by warningpurchase
+
+wave |        No |       Yes |      Total
+-----+-----------+-----------+-----------
+1    |        12 |        20 |         32
+     |     18.75 |     31.25 |      50.00
+     |     37.50 |     62.50 |     100.00
+     |     41.38 |     57.14 |      50.00
+-----+-----------+-----------+-----------
+2    |        17 |        15 |         32
+     |     26.56 |     23.44 |      50.00
+     |     53.12 |     46.88 |     100.00
+     |     58.62 |     42.86 |      50.00
+-----+-----------+-----------+-----------
+Total |        29 |        35 |         64
+
+Statistics for Table of wave by warningpurchase
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 1.5764       0.2093
+Likelihood Ratio Chi-Square               1 1.5831       0.2083
+Fisher's Exact Test                                      0.3129
+
+Phi Coefficient                      0.1569
+Contingency Coefficient              0.1550
+Cramer's V                           0.1569
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_fsr_wave_warningpurchase",
+  "source_file": "nyc_chain_receipt_2015_17_code.sas",
+  "source_blob_sha": "2608b6e55359e69272bd314a513dcef07bf384e3",
+  "source_commit": "8a140860c3f285f78205e1302d2aea301ed718a0",
+  "tier": "real_data",
+  "notes": "PROC FREQ cross-tab of warningpurchase by wave for FSR included records, with chi-square. Same inline-sample substitution as t001."
+}

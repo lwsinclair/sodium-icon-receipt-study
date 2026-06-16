@@ -1,0 +1,32 @@
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+gender    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Male             16     50.00           16        50.00
+Female           16     50.00           32       100.00
+
+                                      Cumulative    Cumulative
+agegroup    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+18-24               6     18.75            6        18.75
+25-34              12     37.50           18        56.25
+35-44               8     25.00           26        81.25
+45-64               6     18.75           32       100.00
+
+                                                  Cumulative    Cumulative
+race                    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+Asian/PI, non-Latino            1      3.12            1         3.12
+Black, non-Latino              14     43.75           15        46.88
+Latino                          7     21.88           22        68.75
+White, non-Latino               8     25.00           30        93.75
+Other, non-Latino               2      6.25           32       100.00
+
+                                                                             Cumulative    Cumulative
+education                                          Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------------------------
+Less than High School                                      1      3.12            1         3.12
+High School Graduate or GED                                5     15.62            6        18.75
+Some College or Technical School (1 to 3 years)           12     37.50           18        56.25
+College Graduate                                          14     43.75           32       100.00

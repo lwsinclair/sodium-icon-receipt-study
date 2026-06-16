@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_fsr_location_warningpurchase",
+  "source_file": "nyc_chain_receipt_2015_17_code.sas",
+  "source_blob_sha": "2608b6e55359e69272bd314a513dcef07bf384e3",
+  "source_commit": "8a140860c3f285f78205e1302d2aea301ed718a0",
+  "tier": "real_data",
+  "notes": "PROC FREQ cross-tab of warningpurchase by location for FSR included records, with chi-square. Substitutes libname/SET against the .sas7bdat with an inline 100-row stratified DATA step sampled from nyc_chain_receipt_2015_17.sas7bdat (full set 4844x22). ods graphics off avoids the auto mosaic plot."
+}
